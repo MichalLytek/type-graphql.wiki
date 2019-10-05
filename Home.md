@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/MichalLytek/type-graphql/master/logo.png)
+![](https://raw.githubusercontent.com/MichalLytek/type-graphql/master/img/logo.png)
 
 ***
 
