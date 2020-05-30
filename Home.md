@@ -4,4 +4,4 @@
 
 All documentation can be found on TypeGraphQL website.
 
-[https://typegraphql.ml/](https://typegraphql.ml/)
+[https://typegraphql.com/](https://typegraphql.com/)
